@@ -4,6 +4,7 @@
 
 ### 🚀 Data Scientist | AI/ML Engineer | Generative AI Enthusiast
 
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Transforming+Data+into+Actionable+Insights;Building+Scalable+AI+Solutions;Machine+Learning+%7C+Deep+Learning+%7C+GenAI" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepkumar2001)
